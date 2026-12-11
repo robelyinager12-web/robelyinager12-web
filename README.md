@@ -1,10 +1,10 @@
 <div align="center">
 
-<img src="https://capsule-render.vercel.app/api?type=waving&color=0D1117&height=200&section=header&text=Robel%20Yinager&fontSize=50&fontColor=60A5FA&fontAlignY=42&animation=fadeIn&desc=Full%20Stack%20Engineer%20%C2%B7%20MERN%20%C2%B7%20Software%20Engineering%20Student&descAlignY=60&descSize=15&descColor=A5F3FC" width="100%"/>
+<img src="https://capsule-render.vercel.app/api?type=waving&color=0D1117&height=200&section=header&text=Robel%20Yinager&fontSize=50&fontColor=60A5FA&fontAlignY=42&animation=fadeIn&desc=Full%20Stack%20%26%20Mobile%20App%20Developer%20%C2%B7%20MERN%20%C2%B7%20Software%20Engineering%20Student&descAlignY=60&descSize=15&descColor=A5F3FC" width="100%"/>
 
 <br/>
 
-[![Typing SVG](https://readme-typing-svg.herokuapp.com?font=JetBrains+Mono&size=22&pause=1000&color=60A5FA&center=true&vCenter=true&width=600&lines=Software+Engineer;Full+Stack+Developer;MERN+Stack+Developer;Backend+Engineer;AI+%26+ML+Explorer;Building+Clean%2C+Accessible+Apps)](https://git.io/typing-svg)
+[![Typing SVG](https://readme-typing-svg.herokuapp.com?font=JetBrains+Mono&size=22&pause=1000&color=60A5FA&center=true&vCenter=true&width=600&lines=Software+Engineer;Full+Stack+and+Mobile+App+Developer;MERN+Stack+Developer;Backend+Engineer;AI+%26+ML+Explorer;Building+Clean%2C+Accessible+Apps)](https://git.io/typing-svg)
 
 <p>
   <a href="mailto:robelyinager12@gmail.com"><img src="https://img.shields.io/badge/Email-0D1117?style=flat-square&logo=gmail&logoColor=60A5FA&labelColor=0D1117" /></a>
@@ -20,17 +20,17 @@
 
 ## About Me
 
-I'm a full-stack developer based in Injibara, Ethiopia, focused on building clean, accessible, and production-ready web applications. I work primarily with the **MERN stack** and modern tooling like **Next.js**, **TypeScript**, and **PostgreSQL**, and I'm actively expanding into **machine learning**, **Android development**, and **cloud infrastructure**.
+I'm a full-stack and mobile app developer based in Injibara, Ethiopia, focused on building clean, accessible, and production-ready web and mobile applications. I work primarily with the **MERN stack** and modern tooling like **Next.js**, **TypeScript**, and **PostgreSQL**, and I'm actively expanding into **machine learning**, **Android development**, and **cloud infrastructure**.
 
 ```javascript
 const robel = {
-  role: "Full-Stack Web Developer",
+  role: "Full-Stack & Mobile App Developer",
   location: "Injibara, Ethiopia",
   education: "B.Sc. Software Engineering — University of Injibara",
   buildingIndependentlySince: "Feb 2024",
   languages: ["Amharic (Native)", "English (Fluent)"],
   currentlyExploring: ["Python", "TensorFlow", "Kotlin / Android Studio", "AWS Cloud Fundamentals"],
-  focus: "Shipping clean, accessible, production-ready web apps",
+  focus: "Shipping clean, accessible, production-ready web and mobile apps",
 };
 ```
 
@@ -180,7 +180,7 @@ const robel = {
 
 <div align="center">
 
-![](https://img.shields.io/badge/Full_Stack-Developer-60A5FA?style=for-the-badge&labelColor=0D1117)
+![](https://img.shields.io/badge/Full_Stack_%26_Mobile_App-Developer-60A5FA?style=for-the-badge&labelColor=0D1117)
 ![](https://img.shields.io/badge/AI_/_ML-Explorer-7DD3FC?style=for-the-badge&labelColor=0D1117)
 ![](https://img.shields.io/badge/Cloud-Fundamentals-5EEAD4?style=for-the-badge&labelColor=0D1117)
 ![](https://img.shields.io/badge/Open_to-Opportunities-A5F3FC?style=for-the-badge&labelColor=0D1117)
